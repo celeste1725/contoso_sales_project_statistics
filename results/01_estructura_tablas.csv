@@ -1,0 +1,9 @@
+﻿Tabla;Filas;Columnas;Celdas_faltantes;Filas_duplicadas
+DimChannel;4;2;0;0
+DimGeography;674;3;3;0
+DimProduct;1690;14;614;0
+DimProductCategory;8;2;0;0
+DimProductSubCategory;44;3;0;0
+DimPromotion;28;7;0;0
+DimStores;310;6;1;0
+FactSales;2282482;14;0;"No calculado; se comprobaron los OrderID"

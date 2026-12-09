@@ -1,0 +1,52 @@
+﻿Tabla;Columna;Tipo_Python;Naturaleza;Valores_faltantes;Valores_distintos
+DimChannel;ChannelKey;int64;Categórica (identificador);0;4
+DimChannel;ChannelName;str;Categórica o texto;0;4
+DimGeography;GeographyKey;int64;Categórica (identificador);0;674
+DimGeography;ContinentName;str;Categórica o texto;0;4
+DimGeography;RegionCountryName;str;Categórica o texto;3;34
+DimProduct;ProductKey;int64;Categórica (identificador);0;1690
+DimProduct;ProductName;str;Categórica o texto;0;1690
+DimProduct;ProductDescription;str;Categórica o texto;0;516
+DimProduct;ProductSubcategoryKey;int64;Categórica (identificador);0;22
+DimProduct;Manufacturer;str;Categórica o texto;0;10
+DimProduct;BrandName;str;Categórica o texto;0;10
+DimProduct;ClassID;int64;Categórica (identificador);0;3
+DimProduct;ClassName;str;Categórica o texto;0;3
+DimProduct;ColorID;int64;Categórica (identificador);0;16
+DimProduct;ColorName;str;Categórica o texto;0;16
+DimProduct;Size;str;Categórica o texto;450;364
+DimProduct;Weight;float64;Cuantitativa continua;164;216
+DimProduct;UnitCost;float64;Cuantitativa continua;0;397
+DimProduct;UnitPrice;float64;Cuantitativa continua;0;350
+DimProductCategory;ProductCategoryKey;int64;Categórica (identificador);0;8
+DimProductCategory;ProductCategory;str;Categórica o texto;0;8
+DimProductSubCategory;ProductSubcategoryKey;int64;Categórica (identificador);0;44
+DimProductSubCategory;ProductSubcategoryName;str;Categórica o texto;0;44
+DimProductSubCategory;ProductCategoryKey;int64;Categórica (identificador);0;8
+DimPromotion;PromotionKey;int64;Categórica (identificador);0;28
+DimPromotion;PromotionLabel;int64;Categórica (identificador);0;28
+DimPromotion;PromotionName;str;Categórica o texto;0;10
+DimPromotion;DiscountPercent;float64;Cuantitativa continua;0;6
+DimPromotion;StartDate;datetime64[us];Temporal;0;22
+DimPromotion;EndDate;datetime64[us];Temporal;0;19
+DimPromotion;Promo_days;int64;Cuantitativa discreta;0;8
+DimStores;StoreKey;int64;Categórica (identificador);0;310
+DimStores;GeographyKey;int64;Categórica (identificador);0;263
+DimStores;StoreType;str;Categórica o texto;0;4
+DimStores;StoreName;str;Categórica o texto;0;306
+DimStores;EmployeeCount;float64;Cuantitativa discreta;1;46
+DimStores;SellingAreaSize;int64;Cuantitativa continua;0;15
+FactSales;OrderID;int64;Categórica (identificador);0;—
+FactSales;DateKey;datetime;Temporal;0;—
+FactSales;channelKey;int64;Categórica (identificador);0;—
+FactSales;StoreKey;int64;Categórica (identificador);0;—
+FactSales;ProductKey;int64;Categórica (identificador);0;—
+FactSales;PromotionKey;int64;Categórica (identificador);0;—
+FactSales;SalesQuantity;int64;Cuantitativa discreta;0;—
+FactSales;ReturnQuantity;int64;Cuantitativa discreta;0;—
+FactSales;Cantidad_total;int64;Cuantitativa discreta;0;213
+FactSales;Devolución;string;Categórica o texto;0;—
+FactSales;Venta_type;string;Categórica o texto;0;—
+FactSales;Devolución_type;string;Categórica o texto;0;—
+FactSales;Precio_unitario;float64;Cuantitativa continua;0;350
+FactSales;Ingresos;float64;Cuantitativa continua;0;12013
